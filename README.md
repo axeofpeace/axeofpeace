@@ -11,9 +11,9 @@
 <p align="center"> </img></a> <a href="https://rentry.co/zephyrus"><img  src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.1" width="40" height="auto" align="center"></img></a> <a href="https://rentry.co/b17"><img  src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.2" width="40" height="auto" align="center"></img></a> <a href="https://rentry.co/piercer"><img  src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.3" width="40" height="auto" align="center"></a> <a href="https://technoblade.atabook.org/"><img src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.4.png" width="40" height="auto" align="center"></img></a>
 <p/>
 
-->@kadita-sand<-
+<p align="center">@kadita-sand</p>
 <p align="center">
-<img src="https://file.garden/ZrPqBUEI4Dz27rRP/ihaveafishtocook width="200">
+<img src="https://file.garden/ZrPqBUEI4Dz27rRP/ihaveafishtocook" width="200">
 </p>
 <br><br>
 <br><br>
