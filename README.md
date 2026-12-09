@@ -13,7 +13,7 @@
 
 <p align="center">@kadita-sand</p>
 <p align="center">
-<img src="https://file.garden/ZrPqBUEI4Dz27rRP/ihaveafishtocook" width="200">
+<img src="https://file.garden/ZrPqBUEI4Dz27rRP/ihaveafishtocook" width="600">
 </p>
 <br><br>
 <br><br>
