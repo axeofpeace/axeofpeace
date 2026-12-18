@@ -33,7 +33,9 @@
    <a href="https://github.com/kadita-san"><img src="https://img.shields.io/badge/kadita-san-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
    <a href="https://github.com/SHXTGVN"><img src="https://img.shields.io/badge/SHXTGVN-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>   <a href="https://github.com/xathetic"><img src="https://img.shields.io/badge/xathetic-rgba(0,0,0,0)?style=flat-square" /></a>
    <br>  <a href="https://github.com/cIu2"><img src="https://img.shields.io/badge/cIu2-rgba(0,0,0,0)?style=flat-square" /></a>
+   </p>
     alts
+   <p align="center">
 <a href="https://github.com/cslimecicle"><img src="https://img.shields.io/badge/cslimecicle-rgba(0,0,0,0)?style=flat-square" /></a> 
 <a href="https://github.com/emeraldduo"><img src="https://img.shields.io/badge/emeraldduo-rgba(0,0,0,0)?style=flat-square" /></a> 
 </p>
