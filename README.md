@@ -11,41 +11,33 @@
 <p align="center"> </img></a> <a href="https://rentry.co/zephyrus"><img  src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.1" width="40" height="auto" align="center"></img></a> <a href="https://rentry.co/b17"><img  src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.2" width="40" height="auto" align="center"></img></a> <a href="https://rentry.co/piercer"><img  src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.3" width="40" height="auto" align="center"></a> <a href="https://technoblade.atabook.org/"><img src="https://file.garden/ZrPqBUEI4Dz27rRP/axeofpeace.4.png" width="40" height="auto" align="center"></img></a>
 <p/>
 
-<p align="center">
-<a href="https://github.com/kadita-san">@kadita-san</a>
+   <table>
+   <tr>      
+   <td>
+   <div align="center">       
+   <details> 
+   <summary> 
+⠀⠀
+   </a>
+   </p>
+   </summary>
+   <table align="center"><caption>
+   <tr><td align="center">
+   <p align="center"> 
+
+    ℐ
+   <p align="center">
+   <a href="https://github.com/kadita-san"><img src="https://img.shields.io/badge/kadita-san-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
+   <a href="https://github.com/SHXTGVN"><img src="https://img.shields.io/badge/SHXTGVN-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>   <a href="https://github.com/xathetic"><img src="https://img.shields.io/badge/xathetic-rgba(0,0,0,0)?style=flat-square" /></a>
+   <br>  <a href="https://github.com/cIu2"><img src="https://img.shields.io/badge/cIu2-rgba(0,0,0,0)?style=flat-square" /></a>
+ 
+     
+    alts
+
+  
+<a href="https://github.com/cslimecicle"><img src="https://img.shields.io/badge/cslimecicle-rgba(0,0,0,0)?style=flat-square" /></a> 
+<a href="https://github.com/emeraldduo"><img src="https://img.shields.io/badge/emeraldduo-rgba(0,0,0,0)?style=flat-square" /></a> 
 </p>
-<p align="center">
-<img src="https://file.garden/ZrPqBUEI4Dz27rRP/ihaveafishtocook" width="600">
-</p>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
+   </p>
+   </td></tr></caption></table>
+   </details>
